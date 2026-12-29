@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumix — Offline Music Player for Android</title>
+<meta name="description" content="Lumix is a clean, offline music player for Android. Your music. Black and white. Nothing else.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='white'/%3E%3Ccircle cx='50' cy='50' r='26' fill='black'/%3E%3Ccircle cx='50' cy='50' r='8' fill='white'/%3E%3C/svg%3E">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg:#080808;--card:#111;--line:#262626;--text:#fff;--muted:#b8b8be}
+  body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;background:rgba(8,8,8,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);z-index:10}
+  .nav{display:flex;align-items:center;gap:14px;padding:16px 0}
+  .logo{width:42px;height:42px;background:#fff;border-radius:12px;display:grid;place-items:center}
+  .logo::after{content:'';width:22px;height:22px;background:#000;border-radius:50%;box-shadow:inset 0 0 0 6px #000}
+  .brand{font-size:22px;font-weight:800;letter-spacing:3px}
+  .nav nav{margin-left:auto;display:flex;gap:26px;color:var(--muted);font-size:15px}
+  .nav nav a:hover{color:#fff}
+  .btn{display:inline-block;background:#fff;color:#000;font-weight:700;padding:14px 30px;border-radius:999px;font-size:16px}
+  .btn:hover{background:#e8e8e8}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid #444}
+  .hero{padding:64px 0 30px;text-align:center}
+  .hero h1{font-size:clamp(44px,8vw,84px);font-weight:900;letter-spacing:1px;line-height:1.05}
+  .hero p{color:var(--muted);font-size:clamp(17px,2.6vw,22px);margin:20px auto 30px;max-width:640px;line-height:1.55}
+  .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px 0 8px}
+  .badge{border:1px solid #3a3a3a;background:#16161a;color:#eee;padding:8px 18px;border-radius:999px;font-size:14px;font-weight:600}
+  .banner{width:100%;border-radius:22px;border:1px solid var(--line);margin:44px 0 10px;display:block}
+  section{padding:56px 0 8px}
+  h2{font-size:clamp(28px,4.5vw,40px);font-weight:800;margin-bottom:12px}
+  .sub{color:var(--muted);font-size:17px;line-height:1.6;max-width:720px}
+  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:32px}
+  .shot{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;text-align:center}
+  .shot img{width:100%;border-radius:14px;display:block}
+  .shot h3{margin:16px 0 6px;font-size:17px}
+  .shot p{color:var(--muted);font-size:14px;line-height:1.5}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:32px}
+  .feature{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+  .feature .icon{width:52px;height:52px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font-size:24px;margin-bottom:18px}
+  .feature h3{font-size:18px;margin-bottom:8px}
+  .feature p{color:var(--muted);font-size:15px;line-height:1.6}
+  .download{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:44px 30px;text-align:center;margin-top:32px}
+  .download .meta{color:var(--muted);margin:16px 0 28px;line-height:1.7}
+  .about{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:36px 30px;margin-top:32px;line-height:1.75;color:#e6e6ea;font-size:16.5px}
+  .about p+p{margin-top:14px}
+  footer{border-top:1px solid var(--line);margin-top:70px;padding:34px 0 44px;color:var(--muted);text-align:center;font-size:14.5px;line-height:1.8}
+  @media(max-width:640px){.nav nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo"></div><div class="brand">LUMIX</div>
+  <nav><a href="#screenshots">Screenshots</a><a href="#features">Features</a><a href="#about">About</a><a href="#download">Download</a></nav>
+</div></header>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>Your music.<br>Black and white.<br>Nothing else.</h1>
+    <p>Lumix is a clean, offline music player for Android — four player designs, your own library, zero ads, zero tracking.</p>
+    <a class="btn" href="lumix-v1.1.apk" download>⬇ Download Lumix v1.1</a>
+    <div class="badges"><span class="badge">100% Offline</span><span class="badge">No ads</span><span class="badge">No account</span><span class="badge">Android 11+</span><span class="badge">4.7 MB</span></div>
+    <img class="banner" src="screenshots/banner.png" alt="Lumix app preview">
+  </div>
+
+  <section id="screenshots">
+    <h2>Screenshots</h2>
+    <p class="sub">A quiet, monochrome interface that keeps the focus on your songs.</p>
+    <div class="shots">
+      <div class="shot"><img src="screenshots/card-home.png" alt="Home screen"><h3>Home</h3><p>Recently played, favorites, history &amp; smart tabs.</p></div>
+      <div class="shot"><img src="screenshots/card-now-playing.png" alt="Now playing"><h3>Now Playing</h3><p>Orbital Dial — one of four player designs.</p></div>
+      <div class="shot"><img src="screenshots/card-search.png" alt="Search"><h3>Search</h3><p>Find songs, artists &amp; albums instantly.</p></div>
+      <div class="shot"><img src="screenshots/card-sort.png" alt="Sort songs"><h3>Sort &amp; Filter</h3><p>Six ways to order your library.</p></div>
+      <div class="shot"><img src="screenshots/card-settings.png" alt="Settings"><h3>Settings</h3><p>Themes, player styles &amp; app icons.</p></div>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>Features</h2>
+    <p class="sub">Everything a local music player should do — and nothing it shouldn't.</p>
+    <div class="features">
+      <div class="feature"><div class="icon">◉</div><h3>4 Player Designs</h3><p>Orbital Dial, Vinyl, Offset Geometric and Cassette — switch anytime.</p></div>
+      <div class="feature"><div class="icon">♪</div><h3>2 Mini Players</h3><p>Classic Bar and Premium Floating, with live previews in Settings.</p></div>
+      <div class="feature"><div class="icon">⌕</div><h3>Instant Search</h3><p>Search by song, artist or album. Nothing shows until you type.</p></div>
+      <div class="feature"><div class="icon">♥</div><h3>Collections</h3><p>Favorites, playlists, history, most-played and smart sections.</p></div>
+      <div class="feature"><div class="icon">◐</div><h3>Black &amp; White Themes</h3><p>Pure white light theme, deep black dark theme, or follow system.</p></div>
+      <div class="feature"><div class="icon">▦</div><h3>5 App Icons</h3><p>Classic Black, Classic White, Vinyl, Cassette and Waveform.</p></div>
+      <div class="feature"><div class="icon">◷</div><h3>Sleep Timer</h3><p>Stop playback automatically, plus auto-resume on launch.</p></div>
+      <div class="feature"><div class="icon">✕</div><h3>Blocked Songs</h3><p>Hide tracks you never want to hear again.</p></div>
+    </div>
+  </section>
+
+  <section id="download">
+    <h2>Download</h2>
+    <div class="download">
+      <h3 style="font-size:26px">Lumix v1.1</h3>
+      <p class="meta">Android 11 or newer · ARM64 · 4.7 MB · Works fully offline<br>
+      Install the APK, allow “install unknown apps” if asked, and allow music access on first launch.</p>
+      <a class="btn" href="lumix-v1.1.apk" download>⬇ Download APK</a>
+      <p class="meta" style="margin-bottom:0">Older version: <a href="lumix.apk" download style="text-decoration:underline">Lumix v1.0</a></p>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Lumix</h2>
+    <div class="about">
+      <p>Lumix started from a simple frustration: music players kept getting louder — more ads, more accounts, more colors, more noise. Lumix goes the other way. It plays the music already on your phone, in a strict black-and-white interface, with player designs that feel crafted rather than generated.</p>
+      <p>There is no streaming, no sign-up, and no tracking. Your library, playlists and listening habits never leave your device. At 4.7 MB, Lumix is light, fast, and fully offline — made for people who still keep their own music.</p>
+      <p>Built by <a href="https://github.com/mrfazlerabbi" style="text-decoration:underline">Fazle Rabbi</a>. If you enjoy Lumix, consider starring the <a href="https://github.com/mrfazlerabbi/lumix-android-releases" style="text-decoration:underline">GitHub repository</a> ⭐</p>
+    </div>
+  </section>
+</div>
+
+<footer><div class="wrap">
+  <div class="brand" style="color:#fff">LUMIX</div>
+  Your music, beautifully simple.<br>
+  <a href="https://github.com/mrfazlerabbi/lumix-android-releases">GitHub</a> · <a href="#download">Download</a> · <a href="#about">About</a>
+</div></footer>
+</body>
+</html>
