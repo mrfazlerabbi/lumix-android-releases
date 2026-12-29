@@ -6,8 +6,7 @@
 
 **Your music. Black and white. Nothing else.**
 
-[![Latest release](https://img.shields.io/github/v/release/mrfazlerabbi728-glitch/lumix-android-releases?style=for-the-badge&color=000000&label=Latest%20Release)](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/mrfazlerabbi728-glitch/lumix-android-releases/total?style=for-the-badge&color=000000&label=Downloads)](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/releases)
+[![Version](https://img.shields.io/badge/Version-v1.0-000000?style=for-the-badge)](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/raw/main/lumix.apk)
 [![Android](https://img.shields.io/badge/Android-11%2B-000000?style=for-the-badge&logo=android&logoColor=white)](#-download)
 [![Offline](https://img.shields.io/badge/100%25-Offline-000000?style=for-the-badge)](#-data-safety--privacy)
 [![No ads](https://img.shields.io/badge/Zero-Ads-000000?style=for-the-badge)](#-data-safety--privacy)
@@ -22,7 +21,7 @@
 
 | App | Listing & Category | Version | Size | Install |
 | --- | --- | --- | --- | --- |
-| 🎵 | **Lumix** `NEW · v1.0` — Music & Audio · Offline player with 4 Now Playing styles, dot-matrix accents & 6 app icons | `v1.0` | 71.5 MB | [![Install APK](https://img.shields.io/badge/Install-APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/releases/latest) |
+| 🎵 | **Lumix** `NEW · v1.0` — Music & Audio · Offline player with 4 Now Playing styles, dot-matrix accents & 6 app icons | `v1.0` | 4.7 MB | [![Install APK](https://img.shields.io/badge/Install-APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/raw/main/lumix.apk) |
 
 ---
 
@@ -32,8 +31,8 @@
 
 **Music & Audio** · Contains no ads · 100% Offline · Android 11.0+
 
-[![Install Lumix APK](https://img.shields.io/badge/Install-Lumix%20APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/releases/latest)
-[![Release notes](https://img.shields.io/badge/Release-Notes-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/releases/tag/v1.0)
+[![Install Lumix APK](https://img.shields.io/badge/Install-Lumix%20APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/raw/main/lumix.apk)
+
 
 > A minimalist offline Android music player built around your own library — four distinct Now Playing designs, a dot-matrix accent font, six selectable app icons, and a strict black-and-white identity in light and dark themes.
 
@@ -56,20 +55,20 @@
 
 ## ⬇️ Download
 
-Get the latest version from the **[Releases page](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/releases/latest)** and download **`lumix.apk`**.
+Download **`lumix.apk`** directly: **[⬇️ Download Lumix v1.0 APK](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/raw/main/lumix.apk)**
 
 | | |
 | --- | --- |
 | **Latest version** | v1.0 |
 | **Package name** | `com.lumix.player` |
 | **Android required** | Android 11 or newer |
-| **Download** | Universal APK — works on arm64-v8a, armeabi-v7a, x86, and x86_64 |
-| **File size** | 71.5 MB |
+| **Download** | ARM64-v8a APK — for most modern Android phones |
+| **File size** | 4.7 MB |
 | **Internet needed** | No — Lumix works fully offline |
 
 ### How to install
 
-1. Download **`lumix.apk`** from the [latest release](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/releases/latest).
+1. Download **`lumix.apk`** using the **Install APK** button above.
 2. Open the downloaded file on your phone.
 3. If Android asks, allow your browser or file manager to **install unknown apps** — this is normal for apps installed outside the Play Store.
 4. Tap **Install**, then open Lumix.
@@ -77,7 +76,7 @@ Get the latest version from the **[Releases page](https://github.com/mrfazlerabb
 
 ### How to update
 
-Download the newest `lumix.apk` from the Releases page and install it over the existing app. Your playlists, favorites, and settings are kept — no need to uninstall first.
+Download the newest `lumix.apk` from this page and install it over the existing app. Your playlists, favorites, and settings are kept — no need to uninstall first.
 
 ---
 
@@ -90,7 +89,7 @@ Download the newest `lumix.apk` from the Releases page and install it over the e
 | **Account requirement** | ✅ None | Install and use immediately — no login, no subscription. |
 | **Permissions** | ✅ Minimal | Music access to find your songs; notifications for playback controls. Nothing else. |
 
-> This repository contains only official Lumix releases and download information. The source code is maintained in a separate private repository and is not published here.
+> This repository contains only the official Lumix APK and download information. The source code is maintained in a separate private repository and is not published here.
 
 ---
 
@@ -112,7 +111,7 @@ No. Lumix is an offline player for music already stored on your phone.
 Open **Settings** inside Lumix — app icons are under **Appearance → App Icon**, player designs under **Player Style**. Changes apply immediately.
 
 **6. How do updates work?**
-Every new version is published on the [Releases page](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/releases). Download the new APK and install it over the old one; your data stays.
+Every new version is published on this page. Download the new APK and install it over the old one; your data stays.
 
 ---
 
