@@ -233,7 +233,7 @@ footer{margin-top:120px}
 
   <section id="screenshots" class="reveal">
 <div class="head"><h2>Built for the way you listen</h2><p class="sub">A quiet, monochrome interface that keeps the focus on your songs.</p></div>
-<div class="show"><div class="deck" id="deck"><div class="shot" data-n="Home" data-d="Your whole library, one clean screen."><img src="screenshots/home.png" alt="Home"></div><div class="shot" data-n="Now Playing" data-d="Focused controls with crafted player designs."><img src="screenshots/now-playing.png" alt="Now Playing"></div><div class="shot" data-n="Search" data-d="Find songs, artists and albums instantly."><img src="screenshots/search.png" alt="Search"></div><div class="shot" data-n="Sort &amp; Filter" data-d="Arrange your music the way you like."><img src="screenshots/sort.png" alt="Sort &amp; Filter"></div><div class="shot" data-n="Settings" data-d="Themes, players and icons in one place."><img src="screenshots/settings.png" alt="Settings"></div></div>
+<div class="show"><div class="deck" id="deck"><div class="shot" data-n="Home" data-d="Your whole library, one clean screen."><img data-dark="screenshots/home-dark.png" data-light="screenshots/home-light.png" src="screenshots/home-dark.png" alt="Home"></div><div class="shot" data-n="Now Playing" data-d="Focused controls with crafted player designs."><img data-dark="screenshots/now-playing-dark.png" data-light="screenshots/now-playing-light.png" src="screenshots/now-playing-dark.png" alt="Now Playing"></div><div class="shot" data-n="Search" data-d="Find songs, artists and albums instantly."><img data-dark="screenshots/search-dark.png" data-light="screenshots/search-light.png" src="screenshots/search-dark.png" alt="Search"></div><div class="shot" data-n="Sort &amp; Filter" data-d="Arrange your music the way you like."><img data-dark="screenshots/sort-dark.png" data-light="screenshots/sort-light.png" src="screenshots/sort-dark.png" alt="Sort &amp; Filter"></div><div class="shot" data-n="Settings" data-d="Themes, players and icons in one place."><img data-dark="screenshots/settings-dark.png" data-light="screenshots/settings-light.png" src="screenshots/settings-dark.png" alt="Settings"></div></div>
 <div class="cap" aria-live="polite"><b id="capT"></b><span id="capD"></span></div><div class="tabs" id="tabs"></div></div></section>
 
   <section id="features" class="reveal">
@@ -382,6 +382,10 @@ if(open)el.open=true;const end=open?el.scrollHeight:el.querySelector('summary').
 const a=el.animate({height:[h+'px',(end+(open?1:1))+'px']},{duration:matchMedia('(prefers-reduced-motion:reduce)').matches?0:320,easing:'cubic-bezier(.2,.8,.2,1)'});
 if(!open)a.onfinish=()=>el.open=false};
 sm.onclick=e=>{e.preventDefault();const open=!d.classList.contains('on');if(open)all.forEach(o=>o!==d&&o.classList.contains('on')&&set(o,false));set(d,open)}});
+</script>
+<script>
+(function(){function swap(){var light=document.documentElement.dataset.theme==='light';document.querySelectorAll('img[data-dark]').forEach(function(i){var s=light?i.dataset.light:i.dataset.dark;if(i.getAttribute('src')!==s)i.src=s;});}
+new MutationObserver(swap).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});swap();})();
 </script>
 </body>
 </html>
