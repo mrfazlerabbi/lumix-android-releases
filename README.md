@@ -55,6 +55,22 @@
 
 ---
 
+## 📸 Screenshots
+
+<div align="center">
+
+| Home | Now Playing | Search |
+|:---:|:---:|:---:|
+| <img src="screenshots/home.png" width="240" alt="Lumix home screen with recently played and mini player"/> | <img src="screenshots/now-playing.png" width="240" alt="Lumix Orbital Dial now playing screen"/> | <img src="screenshots/search.png" width="240" alt="Lumix search screen"/> |
+| **Your library, beautifully organized** | **Orbital Dial player style** | **Find any song instantly** |
+
+| Sort & Filter | Settings |
+|:---:|:---:|
+| <img src="screenshots/sort.png" width="240" alt="Lumix sort songs sheet"/> | <img src="screenshots/settings.png" width="240" alt="Lumix settings with theme, player styles and app icons"/> |
+| **Sort your way** | **Themes, styles & app icons** |
+
+</div>
+
 ## ⬇️ Download
 
 Download the latest version directly: **[⬇️ Download Lumix v1.1 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk)**
