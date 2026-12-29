@@ -402,8 +402,9 @@ new MutationObserver(swap).observe(document.documentElement,{attributes:true,att
         for(var i=0;i<Math.max(pa.length,pb.length);i++){var d=(pb[i]||0)-(pa[i]||0);if(d)return d;}
         return 0;
       });
-      var latest=apks[0], ver=latest.name.match(/v[\d.]+/)[0];
-      document.querySelectorAll('a[href$=".apk"]').forEach(function(a){
+      function verOf(name){return name.match(/v\d+(\.\d+)+/)[0];}
+      var latest=apks[0], ver=verOf(latest.name);
+      document.querySelectorAll('a.btn:not(.ghost)[href$=".apk"]').forEach(function(a){
         if(/lumix-v[\d.]+\.apk$/.test(a.getAttribute('href'))){
           a.href=latest.name;
           if(/^Download v/.test(a.textContent.trim()))a.textContent='Download '+ver;
@@ -415,6 +416,16 @@ new MutationObserver(swap).observe(document.documentElement,{attributes:true,att
       document.querySelectorAll('.facts b').forEach(function(b){
         if(/^v[\d.]+$/.test(b.textContent.trim()))b.textContent=ver;
       });
+      var older=apks.slice(1).map(function(f){return {ver:verOf(f.name),file:f.name};});
+      if(files.some(function(f){return f.name==='lumix.apk';}))older.push({ver:'v1.0',file:'lumix.apk'});
+      var wrap=document.getElementById('oldWrap');
+      if(wrap&&older.length){
+        wrap.innerHTML='<div>'+older.map(function(o){
+          return '<div class="old"><div><h4>Lumix '+o.ver+'</h4><small>Android 11+, ARM64</small></div><a class="btn ghost" href="'+o.file+'" download>Download '+o.ver+'</a></div>';
+        }).join('')+'</div>';
+        var sub=document.querySelector('#oldToggle small');
+        if(sub)sub.textContent=older.map(function(o){return 'Lumix '+o.ver;}).join(' · ');
+      }
     }).catch(function(){});
 })();
 </script>
