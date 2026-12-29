@@ -6,7 +6,7 @@
 
 **Your music. Black and white. Nothing else.**
 
-[![Version](https://img.shields.io/badge/Version-v1.1-000000?style=for-the-badge)](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/raw/main/lumix-v1.1.apk)
+[![Version](https://img.shields.io/badge/Version-v1.1-000000?style=for-the-badge)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk)
 [![Android](https://img.shields.io/badge/Android-11%2B-000000?style=for-the-badge&logo=android&logoColor=white)](#-download)
 [![Offline](https://img.shields.io/badge/100%25-Offline-000000?style=for-the-badge)](#-data-safety--privacy)
 [![No ads](https://img.shields.io/badge/Zero-Ads-000000?style=for-the-badge)](#-data-safety--privacy)
@@ -21,7 +21,7 @@
 
 | App | Listing & Category | Version | Size | Install |
 | --- | --- | --- | --- | --- |
-| 🎵 | **Lumix** `NEW · v1.1` — Music & Audio · Offline player with 4 Now Playing styles, dot-matrix accents & 5 app icons, 5 mini player styles | `v1.1` | 4.7 MB | [![Install APK](https://img.shields.io/badge/Install-APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/raw/main/lumix-v1.1.apk) |
+| 🎵 | **Lumix** `NEW · v1.1` — Music & Audio · Offline player with 4 Now Playing styles, dot-matrix accents & 5 app icons, 5 mini player styles | `v1.1` | 4.7 MB | [![Install APK](https://img.shields.io/badge/Install-APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk) |
 
 ---
 
@@ -31,7 +31,7 @@
 
 **Music & Audio** · Contains no ads · 100% Offline · Android 11.0+
 
-[![Install Lumix APK](https://img.shields.io/badge/Install-Lumix%20APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/raw/main/lumix-v1.1.apk)
+[![Install Lumix APK](https://img.shields.io/badge/Install-Lumix%20APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk)
 
 
 > A minimalist offline Android music player built around your own library — four distinct Now Playing designs, a dot-matrix accent font, six selectable app icons, and a strict black-and-white identity in light and dark themes.
@@ -57,9 +57,9 @@
 
 ## ⬇️ Download
 
-Download the latest version directly: **[⬇️ Download Lumix v1.1 APK](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/raw/main/lumix-v1.1.apk)**
+Download the latest version directly: **[⬇️ Download Lumix v1.1 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk)**
 
-Older version: **[⬇️ Download Lumix v1.0 APK](https://github.com/mrfazlerabbi728-glitch/lumix-android-releases/raw/main/lumix.apk)**
+Older version: **[⬇️ Download Lumix v1.0 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix.apk)**
 
 | | |
 | --- | --- |
