@@ -4,13 +4,13 @@
 
 **A clean, offline music player for Android — your library, four player designs, and a strict black-and-white identity.**
 
-[![Version](https://img.shields.io/badge/Version-v1.3-000000?style=for-the-badge)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk)
+[![Version](https://img.shields.io/badge/Version-v1.1-000000?style=for-the-badge)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk)
 [![Android](https://img.shields.io/badge/Android-11%2B-000000?style=for-the-badge&logo=android&logoColor=white)](#-installation)
 [![Offline](https://img.shields.io/badge/100%25-Offline-000000?style=for-the-badge)](#-privacy)
 [![No ads](https://img.shields.io/badge/Zero-Ads-000000?style=for-the-badge)](#-privacy)
 [![Size](https://img.shields.io/badge/Size-4.7%20MB-000000?style=for-the-badge)](#-installation)
 
-[**🌐 Website**](https://mrfazlerabbi.github.io/lumix-android-releases/) · [**⬇️ Download Lumix v1.3**](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.3.apk) · [Screenshots](#-screenshots) · [Features](#-features) · [FAQ](#-faq)
+[**🌐 Website**](https://mrfazlerabbi.github.io/lumix-android-releases/) · [**⬇️ Download Lumix v1.1**](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk) · [Screenshots](#-screenshots) · [Features](#-features) · [FAQ](#-faq)
 
 <img src="screenshots/banner.png" width="100%" alt="Lumix — your music, black and white, 100% offline"/>
 
@@ -55,7 +55,7 @@ Lumix is a minimalist offline music player built around the music already on you
 
 ## 🚀 Features
 
-### What's New in v1.3
+### What's New in v1.1
 
 - Animated disc with equalizer ring on splash, home header and About
 - LUMIX text elevation animation on splash
@@ -96,14 +96,14 @@ Lumix is a minimalist offline music player built around the music already on you
 
 | | |
 | --- | --- |
-| **Latest version** | v1.3 |
+| **Latest version** | v1.1 |
 | **Package name** | `com.lumix.player` |
 | **Android required** | Android 11 or newer |
 | **Download** | ARM64-v8a APK — for most modern Android phones |
 | **File size** | 4.7 MB |
 | **Internet needed** | No — Lumix works fully offline |
 
-**[⬇️ Download Lumix v1.3 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.3.apk)**
+**[⬇️ Download Lumix v1.1 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk)**
 
 Older versions: [Download Lumix v1.1 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk) · [Download Lumix v1.0 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix.apk)
 
