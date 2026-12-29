@@ -82,6 +82,8 @@ Older version: **[⬇️ Download Lumix v1.0 APK](https://github.com/mrfazlerabb
 
 Download the newest APK from this page and install it over the existing app. Your playlists, favorites, and settings are kept — no need to uninstall first.
 
+> **Note for v1.0 users:** v1.1.1 uses the permanent release signing key. If you installed v1.0, uninstall it once before installing v1.1.1. All later updates install directly over the previous version.
+
 ---
 
 ## 🔒 Data Safety & Privacy
