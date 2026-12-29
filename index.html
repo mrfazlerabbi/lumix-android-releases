@@ -81,6 +81,13 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:32px 0;color:var
 .steps li{counter-increment:n;border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:13.5px}
 .steps b{display:block;color:var(--text);font-size:14.5px}.steps b::before{content:counter(n) ". "}
 @media(max-width:720px){.players{grid-template-columns:1fr 1fr}.specs,.steps{grid-template-columns:1fr}.steps{gap:14px}.release .main{grid-template-columns:auto 1fr;padding:20px}.release .main .btn{grid-column:1/-1;text-align:center}.old{padding:16px 20px}}
+
+.old-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;background:transparent;border:0;border-top:1px solid var(--line);color:var(--text);padding:18px 4px 4px;cursor:pointer;font:inherit;text-align:left}
+.old-toggle b{display:block;font-size:15.5px}.old-toggle small{color:var(--muted);font-size:13px}
+.old-toggle .chev{font-size:22px;color:var(--muted);transition:transform .35s ease;line-height:1}
+.old-toggle[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.old-wrap{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.old-wrap.open{max-height:260px}
 </style>
 </head>
 <body>
@@ -123,7 +130,8 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:32px 0;color:var
 <div class="panel release"><div class="main"><img src="icon.png" alt="Lumix icon">
 <div class="info"><h3>Lumix v1.1 <em>Latest</em></h3><p>2 mini player styles, expandable Settings, clean home header, polished Smart tab</p><small>Android 11+, ARM64, 4.7 MB</small></div>
 <a class="btn" href="lumix-v1.1.apk" download>Download v1.1</a></div>
-<div class="old"><div><h4>Lumix v1.0</h4><p>First public release: 4 player styles, search, playlists, sleep timer</p></div><a class="btn ghost" href="lumix.apk" download>Download v1.0</a></div></div>
+<button class="old-toggle" id="oldToggle" aria-expanded="false"><span><b>Older versions</b><small>Lumix v1.0</small></span><span class="chev">⌄</span></button>
+<div class="old-wrap" id="oldWrap"><div class="old"><div><h4>Lumix v1.0</h4><p>First public release: 4 player styles, search, playlists, sleep timer</p><small>Android 11+, ARM64, 4.7 MB</small></div><a class="btn ghost" href="lumix.apk" download>Download v1.0</a></div></div></div>
 <ol class="steps"><li><b>Download</b>Save the APK to your phone.</li><li><b>Install</b>Open the file and allow “install unknown apps” if asked.</li><li><b>Allow music access</b>Grant it on first launch and your library appears.</li></ol>
 <p class="note">Updating keeps your playlists and settings. v1.0 users should uninstall once before v1.1 (signing key changed); later updates install directly.</p>
 </section>
@@ -174,6 +182,9 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:32px 0;color:var
   sync();
   tb.onclick=()=>{const n=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=n;try{localStorage.setItem('lumix-theme',n)}catch(e){};sync();};
 
+
+const ot=document.getElementById('oldToggle'),ow=document.getElementById('oldWrap');
+ot.onclick=()=>{const open=ow.classList.toggle('open');ot.setAttribute('aria-expanded',open);};
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
