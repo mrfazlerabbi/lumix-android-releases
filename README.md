@@ -1,19 +1,19 @@
 <div align="center">
  
-<img src="screenshots/banner.png" width="100%" alt="Lumix: your music, black and white, 100% offline"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:7c3aed,100:db2777&height=220&section=header&text=LUMIX&fontSize=80&fontColor=ffffff&animation=fadeIn&desc=Offline%20Music%20Player%20for%20Android&descSize=20&descAlignY=60&fontAlignY=38" width="100%" alt="Lumix, offline music player for Android"/>
  
-# Lumix
+<img src="screenshots/banner.png" width="100%" alt="Lumix: your music, black and white, 100% offline"/>
  
 **A minimalist offline music player for Android.**<br>
 Your music. Black and white. Nothing else.
  
-[![Version](https://img.shields.io/badge/version-1.2-000000?style=flat-square)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.2.apk)
-[![Android](https://img.shields.io/badge/Android-11%2B-000000?style=flat-square&logo=android&logoColor=white)](#installation)
-[![Size](https://img.shields.io/badge/size-4.7%20MB-000000?style=flat-square)](#installation)
-[![Offline](https://img.shields.io/badge/offline-100%25-000000?style=flat-square)](#privacy)
-[![Ads](https://img.shields.io/badge/ads-none-000000?style=flat-square)](#privacy)
+[![Version](https://img.shields.io/badge/version-1.2-7c3aed?style=for-the-badge)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.2.apk)
+[![Android](https://img.shields.io/badge/Android-11%2B-16a34a?style=for-the-badge&logo=android&logoColor=white)](#installation)
+[![Size](https://img.shields.io/badge/size-4.7%20MB-0891b2?style=for-the-badge)](#installation)
+[![Offline](https://img.shields.io/badge/offline-100%25-2563eb?style=for-the-badge)](#privacy)
+[![Ads](https://img.shields.io/badge/ads-none-db2777?style=for-the-badge)](#privacy)
  
-### [Download APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.2.apk) &nbsp;|&nbsp; [Visit Website](https://mrfazlerabbi.github.io/lumix-android-releases/)
+[![Download APK](https://img.shields.io/badge/Download_APK-7c3aed?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.2.apk) [![Website](https://img.shields.io/badge/Visit_Website-db2777?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mrfazlerabbi.github.io/lumix-android-releases/)
  
 [Screenshots](#screenshots) · [Features](#features) · [Installation](#installation) · [Privacy](#privacy) · [FAQ](#faq)
  
@@ -45,17 +45,17 @@ Lumix plays the music already stored on your phone. There is no account, no adve
  
 | Area | What you get |
 |---|---|
-| **Now Playing** | Four designs: Orbital Dial, Vinyl, Offset Geometric and Cassette |
-| **Mini player** | Classic Bar and Premium Floating, with live previews |
-| **Search** | Instant search by song, artist or album |
-| **Sorting** | Newest, oldest, title or artist, from a clean bottom sheet |
-| **Collections** | Favorites, playlists, history, most played and smart sections |
-| **Blocked songs** | Hide tracks you never want to hear again |
-| **Playback** | Shuffle, repeat (including repeat one) and background playback with notification controls |
-| **Sleep timer** | Stops playback automatically after 15 to 60 minutes |
-| **Auto-resume** | Continues where you left off on launch |
-| **Themes** | Light, dark or follow system |
-| **App icons** | Classic Black, Classic White, Vinyl, Cassette and Waveform |
+| 🎨 **Now Playing** | Four designs: Orbital Dial, Vinyl, Offset Geometric and Cassette |
+| 🎛️ **Mini player** | Classic Bar and Premium Floating, with live previews |
+| 🔍 **Search** | Instant search by song, artist or album |
+| ↕️ **Sorting** | Newest, oldest, title or artist, from a clean bottom sheet |
+| ❤️ **Collections** | Favorites, playlists, history, most played and smart sections |
+| 🚫 **Blocked songs** | Hide tracks you never want to hear again |
+| ▶️ **Playback** | Shuffle, repeat (including repeat one) and background playback with notification controls |
+| ⏱️ **Sleep timer** | Stops playback automatically after 15 to 60 minutes |
+| 🔁 **Auto-resume** | Continues where you left off on launch |
+| 🌗 **Themes** | Light, dark or follow system |
+| ✨ **App icons** | Classic Black, Classic White, Vinyl, Cassette and Waveform |
  
 ## What's New
  
