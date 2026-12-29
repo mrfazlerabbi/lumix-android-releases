@@ -206,6 +206,20 @@ footer{margin-top:120px}
 @media(max-width:820px){section,#faq{padding-top:72px}.story-main{padding:28px 22px}footer{margin-top:72px}
 #faq .faq summary{padding:22px 6px;font-size:16px}#faq .faq p{padding:0 8px 24px 6px}}
 </style>
+<style>
+html,body{overflow-x:hidden}
+.wrap{width:100%;box-sizing:border-box}
+.old-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:16px 4px;cursor:pointer;color:var(--text);font:inherit;text-align:left}
+.old-toggle span{display:flex;flex-direction:column;gap:2px}
+.old-toggle small{color:var(--muted)}
+.old-toggle .chev{transition:transform .35s}
+.old-toggle[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.old-wrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s ease}
+.old-wrap.open{grid-template-rows:1fr}
+.old-wrap>div{overflow:hidden;min-height:0}
+.old{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 4px;border-top:1px solid var(--line)}
+.facts b{margin-bottom:4px}
+</style>
 </head>
 <body>
 <header><div class="wrap nav">
