@@ -12,7 +12,11 @@
 
 [**🌐 Website**](https://mrfazlerabbi.github.io/lumix-android-releases/) · [**⬇️ Download Lumix v1.1**](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk) · [Screenshots](#-screenshots) · [Features](#-features) · [FAQ](#-faq)
 
-<img src="screenshots/banner.png" width="100%" alt="Lumix — your music, black and white, 100% offline"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="screenshots/banner-light.png">
+  <img src="screenshots/banner-dark.png" width="100%" alt="Lumix — your music, black and white, 100% offline">
+</picture>
 
 </div>
 
