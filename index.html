@@ -88,10 +88,10 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:32px 0;color:var
 .old-wrap{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .4s ease,visibility .4s}.old-wrap>div{overflow:hidden;min-height:0}
 .old-wrap.open{grid-template-rows:1fr;visibility:visible}
 #menuBtn{display:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
-#buddy{display:none;position:fixed;left:0;top:0;z-index:50;pointer-events:none;filter:drop-shadow(0 6px 10px #0006)}
-#buddy svg{display:block;overflow:visible;transition:transform .2s}#buddy .note{fill:var(--text)}#buddy .w{fill:#fff;stroke:#09090b;stroke-width:1.5}#buddy .p{fill:#09090b}
-#buddy .eyes{transform-origin:28px 39px;animation:blink 4s infinite}@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
-#buddy.pop svg{transform:scale(1.3)}
+
+
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);padding-top:28px}#menuBtn{display:block;margin-left:auto}#themeBtn{margin-left:0}
 .links-top{display:none;position:absolute;left:0;right:0;top:62px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px 20px}
 .links-top.open{display:flex}.links-top a{padding:12px 0}section{padding-top:48px}.head{display:block}.head .sub{margin-top:8px}}
@@ -99,9 +99,9 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:32px 0;color:var
 .stats{grid-template-columns:1fr 1fr}.intro{padding:20px}.players figure{padding:20px 8px 14px}.players svg{width:64px;height:64px}
 .release .main{grid-template-columns:minmax(0,1fr);text-align:center}.release img{margin:auto}
 .old{flex-direction:column;align-items:stretch;padding:16px 20px}.old .btn{text-align:center}.old-toggle{padding:16px 20px}}
-#buddy{filter:drop-shadow(0 8px 14px #0007)}#buddy .band{fill:none;stroke:var(--text);stroke-width:4;stroke-linecap:round}
-#buddy .cup{fill:var(--text)}#buddy .p rect,#buddy .mouth rect{fill:#fff}#buddy .p circle{fill:#111114}
-#buddy .eyes{transform-origin:32px 32.5px}#buddy .mouth rect{transform-box:fill-box;transform-origin:center;animation:eq .9s ease-in-out infinite}
+
+
+
 .show{border:1px solid var(--line);border-radius:24px;padding:36px 0 24px;overflow:hidden;text-align:center;background:radial-gradient(ellipse at 50% 30%,color-mix(in srgb,var(--text) 10%,var(--card)),var(--card) 68%)}
 .deck{position:relative;height:440px;touch-action:pan-y}
 .shot{position:absolute;left:50%;top:0;width:204px;height:436px;margin-left:-102px;border:5px solid #34343c;border-radius:30px;overflow:hidden;background:#0b0b0d;box-shadow:0 24px 48px #0007;cursor:pointer;transition:transform .6s cubic-bezier(.2,.8,.2,1),filter .6s,opacity .6s}
@@ -129,17 +129,88 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:32px 0;color:var
 .about p{font-size:15.5px;line-height:1.8}
 @media(max-width:820px){.faq{grid-template-columns:1fr}.about{grid-template-columns:1fr;text-align:center;padding:28px 22px}.about p{text-align:left}}
 /* buddy expressions */
-#buddy .brow{stroke:#fff;stroke-width:2.6;stroke-linecap:round;fill:none;transition:transform .25s}
-#buddy .cheek{fill:#fff;opacity:.22}
-#buddy .smile{stroke:#fff;stroke-width:2.6;stroke-linecap:round;fill:none;opacity:0;transition:opacity .2s}
-#buddy .wow{fill:#fff;opacity:0;transition:opacity .2s}
-#buddy.happy .smile{opacity:1}#buddy.happy .mouth{opacity:0}
-#buddy.wow .wow{opacity:1}#buddy.wow .mouth{opacity:0}
-#buddy.wow .browL{transform:translateY(-3px)}#buddy.wow .browR{transform:translateY(-3px)}
-#buddy.sleepy .eyes{animation:none;transform:scaleY(.15)}
-#buddy .zzz{fill:var(--text);font:700 11px Manrope,sans-serif;opacity:0}
-#buddy.sleepy .zzz{opacity:1;animation:zfloat 1.6s ease-in-out infinite}
+
+
+
+
+
+
+
+
+
+
 @keyframes zfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+
+/* ===== premium layer ===== */
+:root{--bg:#08080a;--card:#131317;--line:#27272e;--glow:rgba(190,196,215,.16);--metal:linear-gradient(135deg,#fff 0%,#b9bcc6 48%,#f4f4f7 100%)}
+:root[data-theme=light]{--bg:#f3f3f6;--card:#fff;--line:#dedee5;--glow:rgba(90,96,125,.17);--metal:linear-gradient(135deg,#34343c 0%,#08080a 55%,#3d3d47 100%)}
+body{background:radial-gradient(900px 600px at 85% -5%,var(--glow),transparent 70%),radial-gradient(800px 700px at -10% 45%,var(--glow),transparent 70%),radial-gradient(900px 600px at 70% 100%,var(--glow),transparent 70%),var(--bg) fixed;transition:color .3s}
+.hero h1{background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
+.btn:not(.ghost),.dl{background:var(--metal);box-shadow:0 10px 28px var(--glow)}
+.stats,.panel,.show{background:linear-gradient(160deg,color-mix(in srgb,var(--card) 90%,var(--text)),var(--card) 55%);box-shadow:0 24px 60px rgba(0,0,0,.14)}
+
+#faq{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:56px;align-items:start;padding-top:96px}
+.faqhead{position:sticky;top:96px}#faq h2,#about h2{font-size:clamp(28px,4vw,42px)}
+#faq .faq{display:flex;flex-direction:column;gap:12px;margin:0}
+#faq .faq details{padding:22px 26px;border-radius:16px;transform:none}
+#faq .faq details[open]{border-color:var(--text);box-shadow:0 18px 40px var(--glow)}
+#faq .faq summary{font-size:17px;align-items:center}#faq .faq p{max-width:62ch;font-size:15px}
+#about{padding-top:96px}
+.story{margin-top:28px;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--card) 86%,var(--text)),var(--card) 50%);box-shadow:0 30px 70px rgba(0,0,0,.2)}
+.story-main{display:grid;grid-template-columns:300px minmax(0,1fr);gap:48px;padding:48px;align-items:center}
+.record{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:conic-gradient(from 30deg,transparent,#ffffff26 8%,transparent 18%,transparent 50%,#ffffff26 58%,transparent 68%),repeating-radial-gradient(circle,#0c0c0f 0 3px,#1d1d22 3px 4px);box-shadow:0 30px 60px rgba(0,0,0,.4);animation:spin 14s linear infinite}
+.record img{width:38%;border-radius:50%}@keyframes spin{to{transform:rotate(360deg)}}
+.story-text p{color:var(--muted);font-size:16px;line-height:1.85;margin-bottom:14px;max-width:62ch}
+.story-text a{text-decoration:underline;color:var(--text)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.facts div{background:var(--card);padding:22px 28px;color:var(--muted);font-size:13.5px}.facts b{display:block;color:var(--text);font:700 18px Sora,sans-serif}
+@media(max-width:820px){#faq{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:56px}.faqhead{position:static}#about{padding-top:56px}.story-main{grid-template-columns:minmax(0,1fr);padding:28px 22px;gap:28px}.record{width:200px;margin:auto}.facts{grid-template-columns:1fr}}
+
+/* cursor companion */
+#buddy{display:none;position:fixed;left:0;top:0;z-index:50;pointer-events:none;filter:drop-shadow(0 6px 10px #0006)}#buddy svg{display:block;overflow:visible;transition:transform .2s}#buddy .note{fill:var(--text)}#buddy .w{fill:#fff;stroke:#09090b;stroke-width:1.5}#buddy .p{fill:#09090b}#buddy .eyes{transform-origin:28px 39px;animation:blink 4s infinite}#buddy.pop svg{transform:scale(1.3)}#buddy{filter:drop-shadow(0 8px 14px #0007)}#buddy .band{fill:none;stroke:var(--text);stroke-width:4;stroke-linecap:round}#buddy .cup{fill:var(--text)}#buddy .p rect,#buddy .mouth rect{fill:#fff}#buddy .p circle{fill:#111114}#buddy .eyes{transform-origin:32px 32.5px}#buddy .mouth rect{transform-box:fill-box;transform-origin:center;animation:eq .9s ease-in-out infinite}#buddy .brow{stroke:#fff;stroke-width:2.6;stroke-linecap:round;fill:none;transition:transform .25s}#buddy .cheek{fill:#fff;opacity:.22}#buddy .smile{stroke:#fff;stroke-width:2.6;stroke-linecap:round;fill:none;opacity:0;transition:opacity .2s}#buddy .wow{fill:#fff;opacity:0;transition:opacity .2s}#buddy.happy .smile{opacity:1}#buddy.happy .mouth{opacity:0}#buddy.wow .wow{opacity:1}#buddy.wow .mouth{opacity:0}#buddy.wow .browL{transform:translateY(-3px)}#buddy.wow .browR{transform:translateY(-3px)}#buddy.sleepy .eyes{animation:none;transform:scaleY(.15)}#buddy .zzz{fill:var(--text);font:700 11px Manrope,sans-serif;opacity:0}#buddy.sleepy .zzz{opacity:1;animation:zfloat 1.6s ease-in-out infinite}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+#buddy svg{width:64px;height:64px;transition:none}
+.fly{position:fixed;left:0;top:0;pointer-events:none;z-index:49;color:var(--text);font-size:15px;animation:fly 1s ease-out forwards}
+@keyframes fly{to{translate:var(--dx) -46px;opacity:0;rotate:25deg}}
+/* player icons */
+.players svg *{transform-box:view-box}
+.players figure:nth-child(1) circle:nth-of-type(3){transform-origin:40px 40px;animation:spin 4s linear infinite;fill:currentColor}
+.players figure:nth-child(1) circle:nth-of-type(2){stroke-dasharray:14 7;transform-origin:40px 40px;animation:spin 12s linear infinite reverse}
+.players figure:nth-child(2) circle:nth-of-type(2){stroke-dasharray:44 16;transform-origin:36px 42px;animation:spin 3s linear infinite}
+.players figure:nth-child(2) path{transform-origin:68px 12px;animation:arm 2.4s ease-in-out infinite}
+.players figure:nth-child(3) path{animation:drift 3s ease-in-out infinite}
+.players figure:nth-child(3) circle{transform-origin:52px 28px;animation:beat 1.2s ease-in-out infinite}
+.players figure:nth-child(4) circle{stroke-dasharray:7 4;animation:spin 3s linear infinite;transform-origin:27px 37px}
+.players figure:nth-child(4) circle:nth-of-type(2){transform-origin:53px 37px}
+@keyframes arm{50%{transform:rotate(7deg)}}@keyframes drift{50%{transform:translate(3px,-3px)}}@keyframes beat{50%{transform:scale(1.3)}}
+/* interactive cards */
+.tilt{position:relative;overflow:hidden;transition:transform .18s ease-out,border-color .25s,opacity .5s,translate .5s}
+.tilt::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(220px circle at var(--px,50%) var(--py,50%),var(--glow),transparent 70%)}
+.tilt:hover::after{opacity:1}
+.reveal .tilt{opacity:0;translate:0 26px}.reveal.in .tilt{opacity:1;translate:0 0;transition-delay:0s}
+.specs li:hover svg{animation:wig .6s ease}@keyframes wig{30%{transform:rotate(-12deg) scale(1.12)}65%{transform:rotate(9deg)}}
+
+/* ===== refined finish ===== */
+section{padding-top:112px}
+.head,.faqhead,#about>h2{display:block;text-align:center;margin:0 auto 40px}
+.head h2,#faq h2,#about h2{font-size:clamp(28px,3.8vw,40px);letter-spacing:-.035em}
+.head .sub,.faqhead .sub{margin:12px auto 0;max-width:52ch;font-size:16px}
+.stats,.panel,.show,.story,.specs li{border-color:transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(160deg,color-mix(in srgb,var(--text) 34%,transparent),color-mix(in srgb,var(--text) 7%,transparent) 40%,color-mix(in srgb,var(--text) 16%,transparent)) border-box;border:1px solid transparent;box-shadow:0 30px 70px -30px rgba(0,0,0,.45)}
+.btn,.dl{letter-spacing:.01em}.btn{padding:14px 30px}
+.btn.ghost{border-color:color-mix(in srgb,var(--text) 25%,transparent)}
+#faq{display:block;padding-top:112px}.faqhead{position:static}
+#faq .faq{max-width:820px;margin:0 auto;gap:0;border-top:1px solid var(--line)}
+#faq .faq details{padding:0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;box-shadow:none;overflow:hidden;transform:none;transition:background .3s}
+#faq .faq details[open]{border-color:color-mix(in srgb,var(--text) 45%,transparent);box-shadow:none;background:linear-gradient(90deg,var(--glow),transparent 75%)}
+#faq .faq summary{padding:28px 20px;font:600 18px/1.4 Sora,sans-serif;letter-spacing:-.02em;gap:24px}
+#faq .faq summary::-webkit-details-marker{display:none}
+#faq .faq summary::after,#faq .faq details[open] summary::after{content:'+';width:36px;height:36px;font:300 22px/1 Manrope,sans-serif;transition:transform .35s,background .35s,color .35s}
+#faq .faq details.on summary::after{transform:rotate(45deg);background:var(--text);color:var(--inv);border-color:var(--text)}
+#faq .faq p{margin:-8px 0 0;padding:0 80px 30px 20px;font-size:15.5px;line-height:1.8}
+.story-main{padding:56px}.facts div{text-align:center}
+footer{margin-top:120px}
+@media(max-width:820px){section,#faq{padding-top:72px}.story-main{padding:28px 22px}footer{margin-top:72px}
+#faq .faq summary{padding:22px 6px;font-size:16px}#faq .faq p{padding:0 8px 24px 6px}}
 </style>
 </head>
 <body>
@@ -183,9 +254,9 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:32px 0;color:var
 </section>
 
   <section id="faq" class="reveal">
-    <h2>Straight answers</h2>
+    <div class="faqhead"><h2>Straight answers</h2><p class="sub">What people ask before they install Lumix.</p></div>
     <div class="faq">
-      <details open><summary>Is Lumix really free and ad-free?</summary><p>Yes. Lumix is completely free, has no ads, no account and no tracking. This website is ad-free too — downloads start immediately, with no countdown.</p></details>
+      <details><summary>Is Lumix really free and ad-free?</summary><p>Yes. Lumix is completely free, has no ads, no account and no tracking. This website is ad-free too — downloads start immediately, with no countdown.</p></details>
       <details><summary>Does Lumix need internet?</summary><p>No. Lumix is a 100% offline player for music already stored on your phone. It never connects to the internet.</p></details>
       <details><summary>Which Android versions are supported?</summary><p>Android 11 or newer, on ARM64 devices — which covers almost every phone from the last several years.</p></details>
       <details><summary>How do I update to a newer version?</summary><p>Download the new APK from this page and install it over the existing app; your playlists and settings stay. Only v1.0 users need to uninstall once before v1.1, because the signing key changed.</p></details>
@@ -195,11 +266,9 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:32px 0;color:var
 
   <section id="about" class="reveal">
     <h2>About Lumix</h2>
-    <div class="about"><div class="face"><img src="icon.png" alt="Lumix icon"><b>LUMIX</b><small>v1.2 · Android 11+</small></div><div>
-      <p>Lumix started from a simple frustration: music players kept getting louder — more ads, more accounts, more colors, more noise. Lumix goes the other way. It plays the music already on your phone, in a strict black-and-white interface, with player designs that feel crafted rather than generated.</p>
-      <p>There is no streaming, no sign-up, and no tracking. Your library, playlists and listening habits never leave your device. At 4.7 MB, Lumix is light, fast, and fully offline — made for people who still keep their own music.</p>
-      <p>Built by <a href="https://github.com/mrfazlerabbi">Fazle Rabbi</a>. If you enjoy Lumix, consider starring the <a href="https://github.com/mrfazlerabbi/lumix-android-releases">GitHub repository</a> ⭐</p></div>
-    </div>
+    <div class="story"><div class="story-main"><div class="record"><img src="icon.png" alt="Lumix icon"></div>
+    <div class="story-text"><p>Lumix started from a simple frustration: music players kept getting louder — more ads, more accounts, more colors, more noise. Lumix goes the other way. It plays the music already on your phone, in a strict black-and-white interface, with player designs that feel crafted rather than generated.</p><p>There is no streaming, no sign-up, and no tracking. Your library, playlists and listening habits never leave your device. At 4.7 MB, Lumix is light, fast, and fully offline — made for people who still keep their own music.</p><p>Built by <a href="https://github.com/mrfazlerabbi">Fazle Rabbi</a>. If you enjoy Lumix, consider starring the <a href="https://github.com/mrfazlerabbi/lumix-android-releases">GitHub repository</a> ⭐</p></div></div>
+    <div class="facts"><div><b>v1.2</b>Latest version</div><div><b>Android 11+</b>ARM64 phones</div><div><b>Offline</b>No account, no tracking</div></div></div>
   </section>
 </div>
 
@@ -267,23 +336,32 @@ ot.onclick=()=>ot.setAttribute('aria-expanded',ow.classList.toggle('open'));
 const mb=document.getElementById('menuBtn'),nl=document.querySelector('.links-top');
 const menu=o=>{nl.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};
 mb.onclick=()=>menu(!nl.classList.contains('open'));nl.onclick=()=>menu(false);
-(()=>{const b=document.getElementById('buddy'),svg=b.firstElementChild,ps=b.querySelectorAll('.p');
+(()=>{const b=document.getElementById('buddy'),ps=b.querySelectorAll('.p');
 const mq=matchMedia('(hover:hover) and (pointer:fine) and (min-width:821px) and (prefers-reduced-motion:no-preference)');
-let mx=0,my=0,x=0,y=0,on=false;
-addEventListener('pointermove',e=>{if(!mq.matches||e.pointerType!=='mouse'){b.style.display='none';on=false;return}
-mx=e.clientX;my=e.clientY;if(!on){on=true;x=mx+40;y=my+40;b.style.display='block'}});
-document.documentElement.addEventListener('pointerleave',()=>{b.style.display='none';on=false});
-let lastMove=performance.now(),speed=0,px=0,py=0;
-addEventListener('pointermove',e=>{speed=Math.hypot(e.clientX-px,e.clientY-py);px=e.clientX;py=e.clientY;lastMove=performance.now()});
-addEventListener('scroll',()=>{b.classList.add('wow');clearTimeout(b._st);b._st=setTimeout(()=>b.classList.remove('wow'),650)},{passive:true});
-addEventListener('pointerdown',()=>{b.classList.add('pop','happy');setTimeout(()=>b.classList.remove('pop','happy'),700)});
-const tick=t=>{if(on){b.classList.toggle('sleepy',t-lastMove>6000);
-if(speed>55&&!b.classList.contains('wow')){b.classList.add('happy');clearTimeout(b._ht);b._ht=setTimeout(()=>b.classList.remove('happy'),600)}
-speed*=.9;
-const tx=Math.min(mx+34,innerWidth-70),ty=Math.min(my+30,innerHeight-70);x+=(tx-x)*.1;y+=(ty-y)*.1;
-const dx=mx-(x+28),dy=my-(y+28),d=Math.hypot(dx,dy)||1,tilt=Math.max(-25,Math.min(25,(tx-x)*.25));
-b.style.transform=`translate(${x}px,${y+Math.sin(t/250)*3}px) rotate(${tilt}deg)`;
+let mx=0,my=0,x=0,y=0,vx=0,vy=0,on=false,last=0,moved=0,noteAt=0,happyTo=0,wowTo=0;
+const hide=()=>{on=false;b.style.display='none'};
+const note=()=>{const n=document.createElement('span');n.className='fly';n.textContent=Math.random()<.5?'♪':'♫';n.style.translate=`${x+28}px ${y}px`;n.style.setProperty('--dx',`${x+28+(Math.random()*50-25)}px`);n.style.setProperty('--y',y+'px');n.style.top='0';document.body.appendChild(n);n.animate([{translate:`${x+30}px ${y+8}px`,opacity:1},{translate:`${x+30+Math.random()*50-25}px ${y-40}px`,opacity:0}],{duration:900,easing:'ease-out'}).onfinish=()=>n.remove();n.style.animation='none'};
+addEventListener('pointermove',e=>{if(!mq.matches||e.pointerType!=='mouse')return hide();mx=e.clientX;my=e.clientY;moved=performance.now();
+if(e.target.closest('a,button,summary,.shot'))happyTo=moved+300;
+if(!on){on=true;x=mx+34;y=my+30;b.style.display='block'}});
+document.documentElement.addEventListener('pointerleave',hide);
+addEventListener('scroll',()=>wowTo=performance.now()+600,{passive:true});
+addEventListener('pointerdown',()=>{if(!on)return;happyTo=performance.now()+700;vy-=9;note();note();note()});
+const tick=t=>{const k=Math.min((t-last)/16.7,3)||1;last=t;if(on){
+const tx=Math.min(mx+34,innerWidth-76),ty=Math.min(my+30,innerHeight-76);
+vx=(vx+(tx-x)*.05*k)*Math.pow(.78,k);vy=(vy+(ty-y)*.05*k)*Math.pow(.78,k);x+=vx*k;y+=vy*k;
+const sp=Math.hypot(vx,vy),st=Math.min(sp*.009,.14),tilt=Math.max(-18,Math.min(18,vx*1.6)),breath=Math.sin(t/420)*.025;
+b.style.transform=`translate(${x}px,${y+Math.sin(t/380)*4}px) rotate(${tilt}deg) scale(${1-st/2-breath},${1+st+breath})`;
+b.classList.toggle('sleepy',t-moved>6000);b.classList.toggle('happy',t<happyTo);b.classList.toggle('wow',t<wowTo&&t>=happyTo);
+if(sp>9&&t>noteAt){note();noteAt=t+220}
+const dx=mx-x-32,dy=my-y-32,d=Math.hypot(dx,dy)||1;
 ps.forEach(p=>p.style.transform=`translate(${dx/d*3}px,${dy/d*3}px)`)}requestAnimationFrame(tick)};requestAnimationFrame(tick)})();
+(()=>{const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('.players figure,.specs li,.facts div').forEach(c=>{c.classList.add('tilt');if(still)return;
+c.onpointermove=e=>{if(e.pointerType!=='mouse')return;const r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+c.style.setProperty('--px',px*100+'%');c.style.setProperty('--py',py*100+'%');
+c.style.transform=`perspective(700px) rotateX(${(.5-py)*9}deg) rotateY(${(px-.5)*9}deg) translateY(-4px)`};
+c.onpointerleave=()=>c.style.transform=''})})();
 </script>
 <script>
 (()=>{const d=document.getElementById('deck'),c=[...d.children],tabs=document.getElementById('tabs');let i=1,timer,x0=null;
@@ -296,6 +374,14 @@ const play=()=>{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion:red
 c.forEach((e,k)=>{const b=document.createElement('button');b.type='button';b.innerHTML=e.dataset.n;tabs.appendChild(b);e.onclick=b.onclick=()=>{go(k);play()}});
 d.onpointerdown=e=>x0=e.clientX;d.onpointerup=e=>{if(x0!==null&&Math.abs(e.clientX-x0)>40){go(i+(e.clientX<x0?1:-1));play()}x0=null};
 addEventListener('resize',()=>go(i));go(i);play()})();
+</script>
+<script>
+document.querySelectorAll('.faq details').forEach((d,_,all)=>{const sm=d.querySelector('summary');
+const set=(el,open)=>{const h=el.offsetHeight;el.getAnimations().forEach(a=>a.cancel());el.classList.toggle('on',open);
+if(open)el.open=true;const end=open?el.scrollHeight:el.querySelector('summary').offsetHeight;
+const a=el.animate({height:[h+'px',(end+(open?1:1))+'px']},{duration:matchMedia('(prefers-reduced-motion:reduce)').matches?0:320,easing:'cubic-bezier(.2,.8,.2,1)'});
+if(!open)a.onfinish=()=>el.open=false};
+sm.onclick=e=>{e.preventDefault();const open=!d.classList.contains('on');if(open)all.forEach(o=>o!==d&&o.classList.contains('on')&&set(o,false));set(d,open)}});
 </script>
 </body>
 </html>
