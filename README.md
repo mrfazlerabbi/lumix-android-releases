@@ -1,167 +1,158 @@
 <div align="center">
-
-# 🎵 Lumix
-
-**A clean, offline music player for Android — your library, four player designs, and a strict black-and-white identity.**
-
-[![Version](https://img.shields.io/badge/Version-v1.2-000000?style=for-the-badge)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk)
-[![Android](https://img.shields.io/badge/Android-11%2B-000000?style=for-the-badge&logo=android&logoColor=white)](#-installation)
-[![Offline](https://img.shields.io/badge/100%25-Offline-000000?style=for-the-badge)](#-privacy)
-[![No ads](https://img.shields.io/badge/Zero-Ads-000000?style=for-the-badge)](#-privacy)
-[![Size](https://img.shields.io/badge/Size-4.7%20MB-000000?style=for-the-badge)](#-installation)
-
-[**🌐 Website**](https://mrfazlerabbi.github.io/lumix-android-releases/) · [**⬇️ Download Lumix v1.2**](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.2.apk) · [Screenshots](#-screenshots) · [Features](#-features) · [FAQ](#-faq)
-
-<img src="screenshots/banner.png" width="100%" alt="Lumix — your music, black and white, 100% offline"/>
-
+ 
+<img src="screenshots/banner.png" width="100%" alt="Lumix: your music, black and white, 100% offline"/>
+ 
+# Lumix
+ 
+**A minimalist offline music player for Android.**<br>
+Your music. Black and white. Nothing else.
+ 
+[![Version](https://img.shields.io/badge/version-1.2-000000?style=flat-square)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.2.apk)
+[![Android](https://img.shields.io/badge/Android-11%2B-000000?style=flat-square&logo=android&logoColor=white)](#installation)
+[![Size](https://img.shields.io/badge/size-4.7%20MB-000000?style=flat-square)](#installation)
+[![Offline](https://img.shields.io/badge/offline-100%25-000000?style=flat-square)](#privacy)
+[![Ads](https://img.shields.io/badge/ads-none-000000?style=flat-square)](#privacy)
+ 
+### [Download APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.2.apk) &nbsp;|&nbsp; [Visit Website](https://mrfazlerabbi.github.io/lumix-android-releases/)
+ 
+[Screenshots](#screenshots) · [Features](#features) · [Installation](#installation) · [Privacy](#privacy) · [FAQ](#faq)
+ 
 </div>
-
+ 
 ---
-
-## Table of Contents
-
-- [Overview](#-overview)
-- [Screenshots](#-screenshots)
-- [Features](#-features)
-- [Installation](#-installation)
-- [Privacy](#-privacy)
-- [FAQ](#-faq)
-
----
-
-## ✨ Overview
-
-Lumix is a minimalist offline music player built around the music already on your phone. No account, no ads, no tracking, no internet — just your library presented in pure black and white, with four distinct Now Playing designs and personalization that stays out of your way.
-
----
-
-## 📸 Screenshots
-
+ 
+## Overview
+ 
+Lumix plays the music already stored on your phone. There is no account, no advertising, no tracking and no internet requirement: just your library in a strict black-and-white interface, with four distinct Now Playing designs.
+ 
+## Screenshots
+ 
 <div align="center">
-
-| **Home Screen** | **Now Playing** | **Search** |
+ 
+| Home | Now Playing | Search |
 |:---:|:---:|:---:|
-| <img src="screenshots/card-home.png" width="270" alt="Home screen with recently played, song list and mini player"/> | <img src="screenshots/card-now-playing.png" width="270" alt="Orbital Dial now playing screen"/> | <img src="screenshots/card-search.png" width="270" alt="Search screen"/> |
-| Recently played, favorites, history & smart tabs | Orbital Dial player design | Find songs, artists & albums instantly |
-
-| **Sort & Filter** | **Settings** |
+| <img src="screenshots/card-home.png" width="260" alt="Home screen with recently played, song list and mini player"/> | <img src="screenshots/card-now-playing.png" width="260" alt="Orbital Dial now playing screen"/> | <img src="screenshots/card-search.png" width="260" alt="Search screen"/> |
+| Recently played, favorites, history and smart tabs | Orbital Dial player design | Find songs, artists and albums instantly |
+ 
+| Sort & Filter | Settings |
 |:---:|:---:|
-| <img src="screenshots/card-sort.png" width="270" alt="Sort songs sheet"/> | <img src="screenshots/card-settings.png" width="270" alt="Settings screen"/> |
-| Six ways to order your library | Themes, player styles & app icons |
-
+| <img src="screenshots/card-sort.png" width="260" alt="Sort songs sheet"/> | <img src="screenshots/card-settings.png" width="260" alt="Settings screen"/> |
+| Six ways to order your library | Themes, player styles and app icons |
+ 
 </div>
-
----
-
-## 🚀 Features
-
-### What's New in v1.2
-
-- Animated disc with equalizer ring on splash, home header and About
-- LUMIX text elevation animation on splash
-
-### What's New in v1.1
-
-> **Cleaner than ever** — Classic Bar and Premium Floating mini player styles, inline expandable Settings selectors with no popups, a clean home header, polished Smart tab, and 5 selectable app icons.
-
-**Player Designs**
-
-- **4 Now Playing styles** — Orbital Dial, Vinyl, Offset Geometric, and Cassette. Switch anytime in Settings.
-- **2 Mini Player styles** — Classic Bar and Premium Floating, with live previews.
-- **Animated splash** — a spinning disc that matches your light or dark theme.
-
-**Library**
-
-- **Instant search** — by song, artist, or album; nothing is shown until you type.
-- **Sort & filter** — newest, oldest, title, or artist, in a clean bottom sheet.
-- **Collections** — favorites, playlists, listening history, most-played, and smart sections.
-- **Blocked songs** — hide tracks you never want to hear again.
-
-**Playback**
-
-- **Shuffle & repeat** — including repeat-one.
-- **Sleep timer** — stop playback automatically after 15–60 minutes.
-- **Auto-resume** — pick up right where you left off on launch.
-- **Background playback** — with media notification controls.
-
-**Personalization**
-
-- **Black & white themes** — pure white light theme, deep black dark theme, or follow system.
-- **5 app icons** — Classic Black, Classic White, Vinyl, Cassette, and Waveform, applied instantly with live previews.
-- **No popups** — every Settings option expands smoothly in place.
-
----
-
-## ⬇️ Installation
-
-| | |
-| --- | --- |
-| **Latest version** | v1.2 |
-| **Package name** | `com.lumix.player` |
-| **Android required** | Android 11 or newer |
-| **Download** | ARM64-v8a APK — for most modern Android phones |
-| **File size** | 4.7 MB |
-| **Internet needed** | No — Lumix works fully offline |
-
-**[⬇️ Download Lumix v1.2 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.2.apk)**
-
-Older versions: [Download Lumix v1.1 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk) · [Download Lumix v1.0 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix.apk)
-
-### How to install
-
-1. Download the APK using the button above.
+ 
+## Features
+ 
+| Area | What you get |
+|---|---|
+| **Now Playing** | Four designs: Orbital Dial, Vinyl, Offset Geometric and Cassette |
+| **Mini player** | Classic Bar and Premium Floating, with live previews |
+| **Search** | Instant search by song, artist or album |
+| **Sorting** | Newest, oldest, title or artist, from a clean bottom sheet |
+| **Collections** | Favorites, playlists, history, most played and smart sections |
+| **Blocked songs** | Hide tracks you never want to hear again |
+| **Playback** | Shuffle, repeat (including repeat one) and background playback with notification controls |
+| **Sleep timer** | Stops playback automatically after 15 to 60 minutes |
+| **Auto-resume** | Continues where you left off on launch |
+| **Themes** | Light, dark or follow system |
+| **App icons** | Classic Black, Classic White, Vinyl, Cassette and Waveform |
+ 
+## What's New
+ 
+### v1.2
+- Animated disc with equalizer ring on the splash screen, home header and About
+- LUMIX text elevation animation on the splash screen
+ 
+<details>
+<summary><b>v1.1</b></summary>
+ 
+- Classic Bar and Premium Floating mini player styles
+- Inline expandable selectors in Settings, with no popups
+- Cleaner home header and a polished Smart tab
+- Five selectable app icons
+ 
+</details>
+ 
+## Installation
+ 
+| Requirement | Details |
+|---|---|
+| Latest version | 1.2 |
+| Android | 11 or newer |
+| Architecture | ARM64-v8a |
+| File size | 4.7 MB |
+| Package name | `com.lumix.player` |
+ 
+1. [Download the latest APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.2.apk).
 2. Open the downloaded file on your phone.
-3. If Android asks, allow your browser or file manager to **install unknown apps** — this is normal for apps installed outside the Play Store.
+3. If prompted, allow your browser or file manager to **install unknown apps**.
 4. Tap **Install**, then open Lumix.
-5. On first launch, allow access to your music so Lumix can find the songs stored on your phone.
-
-### How to update
-
-Download the newest APK from this page and install it over the existing app. Your playlists, favorites, and settings are kept — no need to uninstall first.
-
-> **Note for v1.0 users:** v1.1 uses the permanent release signing key. If you installed v1.0, uninstall it once before installing v1.1. All later updates install directly over the previous version.
-
+5. Allow music access so Lumix can find the songs on your phone.
+ 
+### Updating
+ 
+Install the new APK over the existing app. Your playlists, favorites and settings are kept.
+ 
+> [!IMPORTANT]
+> **Upgrading from v1.0:** uninstall v1.0 first. The release signing key changed in v1.1. Later updates install directly.
+ 
+### Previous releases
+ 
+| Version | Download |
+|---|---|
+| 1.1 | [lumix-v1.1.apk](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk) |
+| 1.0 | [lumix.apk](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix.apk) |
+ 
+## Privacy
+ 
+- **No ads or trackers.** Lumix contains no ad SDKs, telemetry or analytics.
+- **Fully offline.** Your music and listening history never leave your phone.
+- **No account.** No login and no subscription.
+- **Minimal permissions.** Music access to find your songs, and notifications for playback controls.
+ 
+## FAQ
+ 
+<details>
+<summary><b>Why does Android warn me during installation?</b></summary>
+ 
+Lumix is distributed as an APK from GitHub rather than through the Play Store. The warning is standard for apps installed this way.
+</details>
+ 
+<details>
+<summary><b>Why can't Lumix see my songs?</b></summary>
+ 
+Open **Settings → Apps → Lumix → Permissions** on your phone, allow music access, then reopen the app.
+</details>
+ 
+<details>
+<summary><b>Does Lumix stream music online?</b></summary>
+ 
+No. It only plays music already stored on your phone.
+</details>
+ 
+<details>
+<summary><b>How do I change the app icon or player style?</b></summary>
+ 
+Open **Settings** inside Lumix. App icons are under **Appearance → App Icon**, and player designs are under **Player Style**.
+</details>
+ 
+<details>
+<summary><b>How do updates work?</b></summary>
+ 
+Each new version is published here. Download the APK and install it over the old one (v1.0 users, see [Updating](#updating)).
+</details>
+ 
+## About This Repository
+ 
+This repository contains the official Lumix APKs, website, screenshots and download information. The source code is maintained in a separate private repository.
+ 
 ---
-
-## 🔒 Privacy
-
-| Safety check | Status | Details |
-| --- | --- | --- |
-| **Zero ads & trackers** | ✅ | No ad SDKs, telemetry, or analytics in Lumix. |
-| **Fully offline** | ✅ | Your music and listening habits never leave your phone. |
-| **Account requirement** | ✅ None | Install and use immediately — no login, no subscription. |
-| **Permissions** | ✅ Minimal | Music access to find your songs; notifications for playback controls. Nothing else. |
-
-> This repository contains only the official Lumix APKs, screenshots, and download information. The source code is maintained in a separate private repository and is not published here.
-
----
-
-## ❓ FAQ
-
-**1. How do I install Lumix on my Android phone?**
-Tap the download button above, open the downloaded APK file, and allow *"Install unknown apps"* when Android prompts you. Then tap **Install**.
-
-**2. Why does Android warn me during installation?**
-Because Lumix is distributed as an APK from GitHub rather than through the Play Store. The warning is standard for any app installed this way.
-
-**3. Why can't Lumix see my songs?**
-Make sure music access is allowed: **Settings → Apps → Lumix → Permissions** on your phone, then reopen the app.
-
-**4. Does Lumix stream music online?**
-No. Lumix is an offline player for music already stored on your phone.
-
-**5. How do I change the app icon or player style?**
-Open **Settings** inside Lumix — app icons are under **Appearance → App Icon**, player designs under **Player Style**. Changes apply immediately.
-
-**6. How do updates work?**
-Every new version is published on this page. Download the new APK and install it over the old one; your data stays.
-
----
-
+ 
 <div align="center">
-
-**Lumix** — your music, beautifully simple.
-
+ 
+Built by [Fazle Rabbi](https://github.com/mrfazlerabbi)
+ 
 If you enjoy Lumix, consider starring this repository ⭐
-
+ 
 </div>
+ 
