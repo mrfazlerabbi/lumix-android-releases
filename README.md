@@ -12,7 +12,7 @@
 
 [**⬇️ Download Lumix v1.1**](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk) · [Screenshots](#-screenshots) · [Features](#-features) · [FAQ](#-faq)
 
-<img src="screenshots/home.png" width="230" alt="Lumix home screen"/> <img src="screenshots/now-playing.png" width="230" alt="Lumix Orbital Dial now playing"/> <img src="screenshots/settings.png" width="230" alt="Lumix settings"/>
+<img src="screenshots/banner.png" width="100%" alt="Lumix — your music, black and white, 100% offline"/>
 
 </div>
 
@@ -41,12 +41,12 @@ Lumix is a minimalist offline music player built around the music already on you
 
 | **Home Screen** | **Now Playing** | **Search** |
 |:---:|:---:|:---:|
-| <img src="screenshots/home.png" width="240" alt="Home screen with recently played, song list and mini player"/> | <img src="screenshots/now-playing.png" width="240" alt="Orbital Dial now playing screen"/> | <img src="screenshots/search.png" width="240" alt="Search screen"/> |
+| <img src="screenshots/card-home.png" width="270" alt="Home screen with recently played, song list and mini player"/> | <img src="screenshots/card-now-playing.png" width="270" alt="Orbital Dial now playing screen"/> | <img src="screenshots/card-search.png" width="270" alt="Search screen"/> |
 | Recently played, favorites, history & smart tabs | Orbital Dial player design | Find songs, artists & albums instantly |
 
 | **Sort & Filter** | **Settings** |
 |:---:|:---:|
-| <img src="screenshots/sort.png" width="240" alt="Sort songs sheet"/> | <img src="screenshots/settings.png" width="240" alt="Settings screen"/> |
+| <img src="screenshots/card-sort.png" width="270" alt="Sort songs sheet"/> | <img src="screenshots/card-settings.png" width="270" alt="Settings screen"/> |
 | Six ways to order your library | Themes, player styles & app icons |
 
 </div>
