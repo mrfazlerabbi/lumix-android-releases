@@ -387,5 +387,36 @@ sm.onclick=e=>{e.preventDefault();const open=!d.classList.contains('on');if(open
 (function(){function swap(){var light=document.documentElement.dataset.theme==='light';document.querySelectorAll('img[data-dark]').forEach(function(i){var s=light?i.dataset.light:i.dataset.dark;if(i.getAttribute('src')!==s)i.src=s;});}
 new MutationObserver(swap).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});swap();})();
 </script>
+<script>
+// Auto-detect latest Lumix APK from the GitHub repo: pushing a new
+// lumix-vX.Y.apk to the repo updates this page by itself.
+(function(){
+  fetch('https://api.github.com/repos/mrfazlerabbi/lumix-android-releases/contents/')
+    .then(function(r){return r.json();})
+    .then(function(files){
+      var apks=files.filter(function(f){return /^lumix-v\d+(\.\d+)+\.apk$/.test(f.name);});
+      if(!apks.length)return;
+      apks.sort(function(a,b){
+        var pa=a.name.match(/[\d.]+/)[0].split('.').map(Number);
+        var pb=b.name.match(/[\d.]+/)[0].split('.').map(Number);
+        for(var i=0;i<Math.max(pa.length,pb.length);i++){var d=(pb[i]||0)-(pa[i]||0);if(d)return d;}
+        return 0;
+      });
+      var latest=apks[0], ver=latest.name.match(/v[\d.]+/)[0];
+      document.querySelectorAll('a[href$=".apk"]').forEach(function(a){
+        if(/lumix-v[\d.]+\.apk$/.test(a.getAttribute('href'))){
+          a.href=latest.name;
+          if(/^Download v/.test(a.textContent.trim()))a.textContent='Download '+ver;
+        }
+      });
+      document.querySelectorAll('h3').forEach(function(h){
+        if(/^Lumix v/.test(h.textContent))h.innerHTML='Lumix '+ver+' <em>Latest</em>';
+      });
+      document.querySelectorAll('.facts b').forEach(function(b){
+        if(/^v[\d.]+$/.test(b.textContent.trim()))b.textContent=ver;
+      });
+    }).catch(function(){});
+})();
+</script>
 </body>
 </html>
