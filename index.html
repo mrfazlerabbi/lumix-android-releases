@@ -77,7 +77,7 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:32px 0;color:var
 .release em{font:700 11px Manrope,sans-serif;border:1px solid var(--line);border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:middle}
 .release p,.release small{color:var(--muted);font-size:13.5px}
 .old{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 28px;border-top:1px solid var(--line);background:var(--bg)}.old .btn{padding:8px 18px;font-size:13px;white-space:nowrap}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px;list-style:none;counter-reset:n}
+.steps{padding:0;margin-left:0;margin-right:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px;list-style:none;counter-reset:n}
 .steps li{counter-increment:n;border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:13.5px}
 .steps b{display:block;color:var(--text);font-size:14.5px}.steps b::before{content:counter(n) ". "}
 @media(max-width:720px){.players{grid-template-columns:1fr 1fr}.specs,.steps{grid-template-columns:1fr}.steps{gap:14px}.release .main{grid-template-columns:auto 1fr;padding:20px}.release .main .btn{grid-column:1/-1;text-align:center}.old{padding:16px 20px}}
