@@ -10,7 +10,7 @@
 [![No ads](https://img.shields.io/badge/Zero-Ads-000000?style=for-the-badge)](#-privacy)
 [![Size](https://img.shields.io/badge/Size-4.7%20MB-000000?style=for-the-badge)](#-installation)
 
-[**⬇️ Download Lumix v1.1**](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk) · [Screenshots](#-screenshots) · [Features](#-features) · [FAQ](#-faq)
+[**🌐 Website**](https://mrfazlerabbi.github.io/lumix-android-releases/) · [**⬇️ Download Lumix v1.1**](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk) · [Screenshots](#-screenshots) · [Features](#-features) · [FAQ](#-faq)
 
 <img src="screenshots/banner.png" width="100%" alt="Lumix — your music, black and white, 100% offline"/>
 
