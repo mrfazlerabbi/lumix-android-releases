@@ -4,13 +4,13 @@
 
 **A clean, offline music player for Android — your library, four player designs, and a strict black-and-white identity.**
 
-[![Version](https://img.shields.io/badge/Version-v1.1-000000?style=for-the-badge)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk)
+[![Version](https://img.shields.io/badge/Version-v1.1%20Beta-000000?style=for-the-badge)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk)
 [![Android](https://img.shields.io/badge/Android-11%2B-000000?style=for-the-badge&logo=android&logoColor=white)](#-installation)
 [![Offline](https://img.shields.io/badge/100%25-Offline-000000?style=for-the-badge)](#-privacy)
 [![No ads](https://img.shields.io/badge/Zero-Ads-000000?style=for-the-badge)](#-privacy)
 [![Size](https://img.shields.io/badge/Size-4.7%20MB-000000?style=for-the-badge)](#-installation)
 
-[**🌐 Website**](https://mrfazlerabbi.github.io/lumix-android-releases/) · [**⬇️ Download Lumix v1.1**](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk) · [Screenshots](#-screenshots) · [Features](#-features) · [FAQ](#-faq)
+[**🌐 Website**](https://mrfazlerabbi.github.io/lumix-android-releases/) · [**⬇️ Download Lumix v1.1 Beta**](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1-beta.apk) · [Screenshots](#-screenshots) · [Features](#-features) · [FAQ](#-faq)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/banner-dark.png">
@@ -59,14 +59,17 @@ Lumix is a minimalist offline music player built around the music already on you
 
 ## 🚀 Features
 
-### What's New in v1.1
+### What's New in v1.1 Beta
 
+One consolidated update with everything since v1.0:
+
+- In-app update checker — Lumix tells you when a new version is out
 - Animated disc with equalizer ring on splash, home header and About
-- LUMIX text elevation animation on splash
-
-### What's New in v1.1
-
-> **Cleaner than ever** — Classic Bar and Premium Floating mini player styles, inline expandable Settings selectors with no popups, a clean home header, polished Smart tab, and 5 selectable app icons.
+- Song artwork no longer disappears after some hours; extracted covers are kept in persistent storage and lost covers repair automatically
+- Player header, artwork and mini-to-full transition fixes
+- Settings → About Lumix links directly to the developer's GitHub profile and the official Lumix website
+- Cleaner plain sort, search and back icons — no circles, matching the rest of the app
+- Classic Bar and Premium Floating mini players, inline expandable Settings selectors with no popups, and 5 selectable app icons
 
 **Player Designs**
 
@@ -100,16 +103,16 @@ Lumix is a minimalist offline music player built around the music already on you
 
 | | |
 | --- | --- |
-| **Latest version** | v1.1 |
+| **Latest version** | v1.1 Beta |
 | **Package name** | `com.lumix.player` |
 | **Android required** | Android 11 or newer |
 | **Download** | ARM64-v8a APK — for most modern Android phones |
 | **File size** | 4.7 MB |
 | **Internet needed** | No — Lumix works fully offline |
 
-**[⬇️ Download Lumix v1.1 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk)**
+**[⬇️ Download Lumix v1.1 Beta APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1-beta.apk)**
 
-Older versions: [Download Lumix v1.1 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1.apk) · [Download Lumix v1.0 APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix.apk)
+Older versions: [v1.0](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix.apk)
 
 ### How to install
 
