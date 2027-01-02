@@ -4,13 +4,13 @@
 
 **A clean, offline music player for Android — your library, four player designs, and a strict black-and-white identity.**
 
-[![Version](https://img.shields.io/badge/Version-v1.1%20Meta-000000?style=for-the-badge)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1-meta.apk)
+[![Version](https://img.shields.io/badge/Version-v1.1%20Stable-000000?style=for-the-badge)](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1-stable.apk)
 [![Android](https://img.shields.io/badge/Android-11%2B-000000?style=for-the-badge&logo=android&logoColor=white)](#-installation)
 [![Offline](https://img.shields.io/badge/100%25-Offline-000000?style=for-the-badge)](#-privacy)
 [![No ads](https://img.shields.io/badge/Zero-Ads-000000?style=for-the-badge)](#-privacy)
 [![Size](https://img.shields.io/badge/Size-4.7%20MB-000000?style=for-the-badge)](#-installation)
 
-[**🌐 Website**](https://mrfazlerabbi.github.io/lumix-android-releases/) · [**⬇️ Download Lumix v1.1 Meta**](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1-meta.apk) · [Screenshots](#-screenshots) · [Features](#-features) · [FAQ](#-faq)
+[**🌐 Website**](https://mrfazlerabbi.github.io/lumix-android-releases/) · [**⬇️ Download Lumix v1.1 Stable**](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1-stable.apk) · [Screenshots](#-screenshots) · [Features](#-features) · [FAQ](#-faq)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/banner-dark.png">
@@ -59,7 +59,14 @@ Lumix is a minimalist offline music player built around the music already on you
 
 ## 🚀 Features
 
-### What's New in v1.1 Meta
+### What's New in v1.1 Stable
+
+- **Rename & cover fixes** — changing a cover after renaming works, and renaming no longer asks for a rescan
+- **Voice-recording seeking** — drag the seek bar on phone recordings and playback follows
+- **Edit Details** — artist, album, genre and year, saved into the song file itself
+- **Themed dialogs** — every popup matches the app's black-and-white theme, light and dark
+
+Everything from v1.1 Meta is still here:
 
 - **10-band equalizer** — presets, bass boost and per-band sliders that apply live while you listen
 - **Custom cover photo** — saved into the song file itself, so every music player shows your cover
@@ -114,16 +121,16 @@ Everything from v1.1 Beta is still here:
 
 | | |
 | --- | --- |
-| **Latest version** | v1.1 Meta |
+| **Latest version** | v1.1 Stable |
 | **Package name** | `com.lumix.player` |
 | **Android required** | Android 11 or newer |
 | **Download** | ARM64-v8a APK — for most modern Android phones |
 | **File size** | 4.7 MB |
 | **Internet needed** | No — Lumix works fully offline |
 
-**[⬇️ Download Lumix v1.1 Meta APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1-meta.apk)**
+**[⬇️ Download Lumix v1.1 Stable APK](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1-stable.apk)**
 
-Older versions: [v1.1 Beta](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1-beta.apk) · [v1.0](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix.apk)
+Older versions: [v1.1 Meta](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1-meta.apk) · [v1.1 Beta](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix-v1.1-beta.apk) · [v1.0](https://github.com/mrfazlerabbi/lumix-android-releases/raw/main/lumix.apk)
 
 ### How to install
 
