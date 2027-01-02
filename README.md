@@ -67,6 +67,9 @@ Lumix is a minimalist offline music player built around the music already on you
 - **Themed dialogs** — every popup matches the app's black-and-white theme, light and dark
 - **Recording covers** — adding a cover or editing details on a voice recording converts it to M4A and embeds them into the file
 - **Message banners** — in-app messages now dismiss themselves after a few seconds
+- **Recorder MP3 editing** — fix "Unknown Artist", edit details and add covers on MP3 voice recordings
+- **Overall stability** — whole-app audit fixes across library, player, search and settings
+- **First-install intro** — a short animated welcome the first time you open Lumix
 
 Everything from v1.1 Meta is still here:
 
