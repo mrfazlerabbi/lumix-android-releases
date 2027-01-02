@@ -70,6 +70,7 @@ Lumix is a minimalist offline music player built around the music already on you
 - **Recorder MP3 editing** — fix "Unknown Artist", edit details and add covers on MP3 voice recordings
 - **Overall stability** — whole-app audit fixes across library, player, search and settings
 - **First-install intro** — a short animated welcome the first time you open Lumix
+- **Cleaner start** — no app icon on the splash screen, only the animated Lumix splash
 
 Everything from v1.1 Meta is still here:
 
