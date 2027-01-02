@@ -69,7 +69,8 @@ One consolidated update with everything since v1.0:
 - Player header, artwork and mini-to-full transition fixes
 - Settings → About Lumix links directly to the developer's GitHub profile and the official Lumix website
 - Cleaner plain sort, search and back icons — no circles, matching the rest of the app
-- Classic Bar and Premium Floating mini players, inline expandable Settings selectors with no popups, and 5 selectable app icons
+- Classic Bar and Premium Floating mini players, inline expandable Settings selectors with no popups, and 5 selectable app icons — Classic Black, Classic White, Waveform, Waveform White, and Orbit Note
+- Skeleton loading effect while your library loads, and the loading screen icon now follows your selected app icon
 
 **Player Designs**
 
@@ -94,7 +95,7 @@ One consolidated update with everything since v1.0:
 **Personalization**
 
 - **Black & white themes** — pure white light theme, deep black dark theme, or follow system.
-- **5 app icons** — Classic Black, Classic White, Vinyl, Cassette, and Waveform, applied instantly with live previews.
+- **5 app icons** — Classic Black, Classic White, Waveform, Waveform White, and Orbit Note, applied instantly with live previews.
 - **No popups** — every Settings option expands smoothly in place.
 
 ---
